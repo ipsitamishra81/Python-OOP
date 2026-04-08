@@ -1,0 +1,24 @@
+Machine Learning (ML) and Deep Learning (DL) are both subsets of Artificial Intelligence (AI), but they differ in how they learn, the data
+ they require, and the complexity of their models.
+
+Machine Learning involves algorithms that learn patterns from data and make predictions or decisions without explicit programming. It works
+ well with small to medium datasets, often requires manual feature extraction, and is easier to interpret. Common algorithms include 
+supervised, unsupervised, and reinforcement learning. ML is widely used for structured data tasks like spam detection, recommendation systems, and predictive analytics.
+
+Deep Learning, a subset of ML, uses multi-layered artificial neural networks to automatically learn features from raw data. It excels with large, unstructured datasets such as images, audio, and text. DL models like CNNs, RNNs, LSTMs, GANs, and Transformers can capture complex, non-linear relationships. However, they require high computational power (GPUs/TPUs) and longer training times, often acting as a “black box” in terms of interpretability.
+
+Key Differences:
+
+Data Requirement: ML can perform well with smaller datasets; DL needs massive datasets for accuracy.
+
+Feature Extraction: ML relies on human experts; DL learns features automatically.
+
+Training Time: ML trains faster; DL is slower but can achieve higher accuracy with enough data.
+
+Hardware Needs: ML can run on CPUs; DL often requires GPUs/TPUs.
+
+Interpretability: ML models are easier to explain; DL models are harder to interpret.
+
+Applications: ML – fraud detection, stock prediction; DL – image recognition, NLP, autonomous driving.
+
+When to choose: Use ML for structured, smaller datasets where interpretability matters; choose DL for large-scale, unstructured, and complex pattern recognition tasks.
